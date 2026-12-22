@@ -1,14 +1,6 @@
-# Hi, I'm Hoang Thanh Phong 👋
+# Hi, I'm Dyan 👋
 
 I'm a mobile app developer building and publishing apps for **Android and iOS** — from product idea and UI design to store release on Google Play and the App Store.
-
-## 🚀 What I build
-
-- **Mobile apps** — cross-platform apps with Flutter, plus native Android/iOS where it fits
-- **Kids & education apps** — e.g. *Kigo: Tiếng Anh Cho Bé* (English for kids) and *Toán Nhí* (Grade 1 math)
-- **Utility & productivity apps** — e.g. *Virelo* (photo & video cleaner), *Device Monitor* (battery widget), *Smart Scanner* (document & ID scanner)
-- **Lifestyle apps** — e.g. *Duora*, a couples journal with shared drawing canvas and home-screen widgets
-- **Privacy-first tools** — on-device processing, no unnecessary accounts or cloud uploads
 
 ## 🛠️ Languages & tools
 
@@ -32,19 +24,6 @@ I'm a mobile app developer building and publishing apps for **Android and iOS** 
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-
-## 📱 Focus areas
-
-- App Store & Google Play publishing — listings, screenshots, subscriptions and in-app purchases
-- Multi-language apps — Vietnamese, English, Spanish, Bahasa Indonesia, Português (Brasil)
-- Clean UI/UX and smooth, lightweight user experiences
-- Offline-first and on-device features where privacy matters
-
-## 🌱 Currently
-
-- Publishing and improving my apps on Google Play and the App Store
-- Exploring on-device AI features for photo and document apps
-- Improving my English (TOEIC)
 
 ---
 
